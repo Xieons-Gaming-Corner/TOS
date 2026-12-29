@@ -1,15 +1,3 @@
-<!--
-EDITOR NOTE — DAVE MUST RESOLVE BEFORE PUBLISHING (delete this comment before publishing):
-1. Contact route: §15 uses Support Tickets + Discord invite only. A banned user / parent cannot join to open a ticket — add a private contact route (e.g. email alias) or accept that gap deliberately.
-2. Advertising-nickname penalty (§5.3): aligned to the "may ban, warnings not guaranteed, staff discretion" version of the rules. Confirm first-offense handling vs temporary-suspension + !unban version.
-3. XGC-hosted tournaments (§11.2): event-rules-govern wording kept; July 2025 Modification Policy says instant ban in XGC-hosted tournaments. Decide scope.
-4. §11.3 seed mechanism generalized to "hosted raid activities" — confirm you want the mechanism undescribed publicly.
-5. Raw user mention removed from §15 — re-add only deliberately.
-6. Server Rules link in §2 is TBD — insert canonical URL.
-7. May/will removal wording for under-18 post-Feb-1 joins: "may be removed" used here; public post said "will". Match everywhere.
-8. Governing law / IP paragraph not added — lawyer decision.
-9. Lawyer review recommended (minors, liability) — not legal advice.
--->
 
 # XGC Bot Terms of Service
 
